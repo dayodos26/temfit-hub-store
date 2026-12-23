@@ -1,0 +1,1743 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TemFit Hub — Curated Male &amp; Unisex Wears in Lagos</title>
+
+  <!-- Google Fonts: Fraunces (Display Serif) & Plus Jakarta Sans (Body & UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#141414',
+            crisp: '#FFFFFF',
+            stone: '#F2F0EC',
+            slate: '#3A3A3A',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          borderColor: {
+            hairline: 'rgba(20, 20, 20, 0.14)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base editorial refinements */
+    body {
+      background-color: #FFFFFF;
+      color: #141414;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-display {
+      font-family: 'Fraunces', Georgia, serif;
+      font-variation-settings: "SOFT" 30, "WONK" 0;
+    }
+
+    .hairline-border {
+      border-color: rgba(20, 20, 20, 0.14);
+    }
+
+    .ink-shadow {
+      box-shadow: 4px 4px 0px #141414;
+    }
+
+    .ink-shadow-sm {
+      box-shadow: 2px 2px 0px #141414;
+    }
+
+    /* Custom subtle fabric grid pattern for editorial showcase */
+    .fabric-weave {
+      background-image: radial-gradient(rgba(20, 20, 20, 0.08) 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+
+    /* Authentic boutique quote-slip styling (output card only) */
+    .boutique-slip {
+      background-color: #FFFFFF;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 35px,
+        rgba(20, 20, 20, 0.05) 35px,
+        rgba(20, 20, 20, 0.05) 36px
+      );
+      position: relative;
+    }
+
+    .boutique-slip-perforation {
+      border-top: 2px dashed rgba(20, 20, 20, 0.28);
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #seller-output-box,
+      #seller-output-box * {
+        visibility: visible;
+      }
+      #seller-output-box {
+        position: fixed;
+        inset: 0;
+        margin: 0;
+        box-shadow: none;
+        border: 1px solid #141414;
+        background: #FFFFFF;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+
+    /* Drawer transition */
+    .drawer-backdrop {
+      transition: opacity 0.25s ease;
+    }
+    .drawer-panel {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-crisp text-ink selection:bg-ink selection:text-crisp">
+
+  <!-- 1. TOP ANNOUNCEMENT BAR -->
+  <div class="bg-ink text-crisp text-xs sm:text-[13px] tracking-wide py-2.5 px-4 border-b border-ink">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center">
+      <p class="font-medium">NATIONWIDE DELIVERY &bull; BANK TRANSFER ACCEPTED &bull; DRESS BETTER. FEEL GREATER.</p>
+      <p class="hidden md:block text-crisp/80">WHATSAPP 08171013543 &bull; Men&rsquo;s &amp; Unisex Wear</p>
+    </div>
+  </div>
+
+  <!-- 2. STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-crisp/95 backdrop-blur-sm border-b hairline-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo Lockup -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-crisp border border-ink/20 overflow-hidden flex items-center justify-center shrink-0">
+          <img
+            src="ref_ca825707.jpeg"
+            alt="TemFit Hub Official Circular Logo"
+            class="w-full h-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <span class="hidden w-full h-full items-center justify-center font-display font-bold text-xs tracking-tight text-ink">TFH</span>
+        </div>
+        <div>
+          <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-ink block leading-none">TemFit Hub</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate font-semibold mt-1 block">Men&rsquo;s &amp; Unisex Wear</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate">
+        <a href="#shop-drops" class="hover:text-ink transition-colors py-2">Shop</a>
+        <a href="#how-it-works" class="hover:text-ink transition-colors py-2">About</a>
+        <a href="#size-guide-section" class="hover:text-ink transition-colors py-2">Size Guide</a>
+        <a href="https://wa.me/2348171013543" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors py-2">WhatsApp</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button
+          type="button"
+          onclick="openPhotoManagerModal('assign')"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border hairline-border text-xs font-semibold text-ink hover:bg-stone transition-colors"
+        >
+          <span>Manage Shop</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="toggleBagDrawer(true)"
+          aria-label="Open Bag"
+          class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-ink text-crisp text-xs sm:text-sm font-semibold hover:bg-slate transition-colors"
+        >
+          <span>BAG</span>
+          <span id="bag-count-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-crisp text-ink text-xs font-bold">0</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-2.5 rounded-lg border hairline-border text-ink hover:bg-stone"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-crisp border-t hairline-border px-4 py-4 space-y-2">
+      <a href="#shop-drops" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-ink hover:bg-stone">Shop</a>
+      <a href="#how-it-works" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-ink hover:bg-stone">About</a>
+      <a href="#size-guide-section" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-ink hover:bg-stone">Size Guide</a>
+      <button type="button" onclick="toggleMobileMenu(); openPhotoManagerModal('assign');" class="w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate hover:bg-stone">Manage Shop</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 3. ASYMMETRIC EDITORIAL HERO SECTION -->
+    <section class="bg-stone border-b hairline-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: High-Contrast Editorial Copy -->
+          <div class="lg:col-span-7 space-y-6 sm:space-y-8">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-crisp border hairline-border text-xs font-semibold tracking-wide text-ink">
+              <span class="w-2 h-2 rounded-full bg-ink"></span>
+              <span>YOUR EVERYDAY STYLE DESTINATION</span>
+            </div>
+
+            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[62px] text-ink leading-[1.06] tracking-tight">
+              WEAR YOUR STYLE.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate max-w-2xl leading-relaxed">
+              Discover men&rsquo;s and unisex fashion for everyday confidence. Fresh looks, easy fits and streetwear-inspired essentials.
+            </p>
+
+            <!-- Primary Shop CTA -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a
+                href="#shop-drops"
+                class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-ink text-crisp font-semibold text-sm sm:text-base hover:bg-slate transition-colors ink-shadow-sm"
+              >
+                <span>SHOP THE COLLECTION</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a
+                href="https://wa.me/2348171013543"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-crisp text-ink border border-ink font-semibold text-sm sm:text-base hover:bg-stone transition-colors"
+              >
+                <span>CHAT WITH US &bull; 08171013543</span>
+              </a>
+            </div>
+
+            <!-- Credibility & Highlights Row -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t hairline-border max-w-xl">
+              <div>
+                <p class="font-display font-bold text-base sm:text-lg text-ink">&harr; TRENDY STYLES</p>
+                <p class="text-xs sm:text-sm text-slate mt-0.5">Fresh everyday looks</p>
+              </div>
+              <div>
+                <p class="font-display font-bold text-base sm:text-lg text-ink">&#9671; QUALITY PICKS</p>
+                <p class="text-xs sm:text-sm text-slate mt-0.5">Easy fits &amp; staples</p>
+              </div>
+              <div>
+                <p class="font-display font-bold text-base sm:text-lg text-ink">&#9733; GREAT VALUE</p>
+                <p class="text-xs sm:text-sm text-slate mt-0.5">Nationwide delivery</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Shop by Collection Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-crisp rounded-2xl border border-ink p-5 sm:p-7 ink-shadow">
+              <div class="flex items-center justify-between pb-4 border-b hairline-border">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-[0.15em] text-slate">FIND YOUR FIT</span>
+                  <h2 class="font-display font-semibold text-xl text-ink mt-0.5">SHOP BY COLLECTION</h2>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-stone border hairline-border text-xs font-bold text-ink">Men&rsquo;s &amp; Unisex</span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-slate mt-4 mb-4">
+                Explore easy-to-style pieces for your everyday rotation.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="applyCollectionFilter('T-Shirts')" class="p-4 rounded-xl bg-stone border hairline-border hover:border-ink text-left transition-colors">
+                  <span class="block font-display font-bold text-sm text-ink">T-SHIRTS</span>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate mt-2">SHOP NOW &#8599;</span>
+                </button>
+                <button type="button" onclick="applyCollectionFilter('Hoodies')" class="p-4 rounded-xl bg-stone border hairline-border hover:border-ink text-left transition-colors">
+                  <span class="block font-display font-bold text-sm text-ink">HOODIES</span>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate mt-2">SHOP NOW &#8599;</span>
+                </button>
+                <button type="button" onclick="applyCollectionFilter('Polos')" class="p-4 rounded-xl bg-stone border hairline-border hover:border-ink text-left transition-colors">
+                  <span class="block font-display font-bold text-sm text-ink">POLOS</span>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate mt-2">SHOP NOW &#8599;</span>
+                </button>
+                <button type="button" onclick="applyCollectionFilter('Unisex')" class="p-4 rounded-xl bg-stone border hairline-border hover:border-ink text-left transition-colors">
+                  <span class="block font-display font-bold text-sm text-ink">UNISEX FITS</span>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate mt-2">SHOP NOW &#8599;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE SHOP CURATIONS GRID ("THE LATEST EDIT / FEATURED PIECES") -->
+    <section id="shop-drops" class="py-16 sm:py-24 bg-crisp border-b hairline-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header & Category Filter Tabs -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b hairline-border">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-slate">THE LATEST EDIT</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink mt-2">FEATURED PIECES</h2>
+            <p class="text-sm sm:text-base text-slate mt-2 max-w-xl">
+              Sample items and prices can be replaced with your real inventory in the shop manager.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3 flex-wrap">
+            <!-- Shop Manager Trigger -->
+            <button
+              type="button"
+              onclick="openPhotoManagerModal('assign')"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-stone text-ink border border-ink text-xs sm:text-sm font-semibold hover:bg-ink hover:text-crisp transition-colors"
+            >
+              <span>MANAGE SHOP</span>
+            </button>
+
+            <!-- Filter Tabs -->
+            <div role="tablist" aria-label="Filter clothing categories" class="flex flex-wrap gap-2">
+              <button type="button" data-filter="all" class="filter-tab active px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-ink text-crisp border border-ink transition-colors">
+                ALL
+              </button>
+              <button type="button" data-filter="Men" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-crisp text-ink border hairline-border hover:bg-stone transition-colors">
+                MEN
+              </button>
+              <button type="button" data-filter="Unisex" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-crisp text-ink border hairline-border hover:bg-stone transition-colors">
+                UNISEX
+              </button>
+              <button type="button" data-filter="T-Shirts" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-crisp text-ink border hairline-border hover:bg-stone transition-colors">
+                T-SHIRTS
+              </button>
+              <button type="button" data-filter="Hoodies" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-crisp text-ink border hairline-border hover:bg-stone transition-colors">
+                HOODIES
+              </button>
+              <button type="button" data-filter="Polos" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-crisp text-ink border hairline-border hover:bg-stone transition-colors">
+                POLOS
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid Container (Populated by JavaScript) -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+          <!-- Cards rendered dynamically -->
+        </div>
+
+        <!-- Bottom Action Strip -->
+        <div class="mt-12 p-6 rounded-2xl bg-stone border hairline-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <p class="font-display font-semibold text-lg text-ink">Need help picking your size?</p>
+            <p class="text-sm text-slate mt-0.5">Check our measurement guide in CM or Inches before adding to your bag.</p>
+          </div>
+          <button
+            type="button"
+            onclick="openSizeModal()"
+            class="px-5 py-3 rounded-xl bg-crisp text-ink border border-ink text-xs sm:text-sm font-semibold hover:bg-ink hover:text-crisp transition-colors shrink-0"
+          >
+            Open Measurement Guide
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT TEMFIT HUB -->
+    <section id="how-it-works" class="py-16 sm:py-20 bg-stone border-b hairline-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-[0.16em] text-slate">ABOUT TEMFIT HUB</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink mt-2">STYLE THAT FEELS LIKE YOU.</h2>
+          <p class="text-sm sm:text-base text-slate mt-3 leading-relaxed">
+            TemFit Hub is your destination for men&rsquo;s and unisex fashion. We&rsquo;re here for versatile pieces, confident everyday looks and styles that let you express yourself.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-4">
+            <a
+              href="https://wa.me/2348171013543"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-ink text-crisp font-semibold text-xs sm:text-sm hover:bg-slate transition-colors"
+            >
+              <span>CHAT WITH US &rarr;</span>
+            </a>
+            <span class="text-xs font-bold uppercase tracking-wider text-ink">WHATSAPP 08171013543</span>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-6 text-xs sm:text-sm font-semibold text-ink">
+            <span>- NATIONWIDE DELIVERY</span>
+            <span>- BANK TRANSFER</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SIZE & FIT GUIDE SECTION -->
+    <section id="size-guide-section" class="py-16 sm:py-24 bg-stone border-b hairline-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.16em] text-slate">Precision Sizing</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink mt-2">Size &amp; Fit Chart</h2>
+          <p class="text-sm sm:text-base text-slate mt-2">
+            Check chest width, garment length, and waist measurements in CM or Inches before selecting your size.
+          </p>
+        </div>
+
+        <div class="bg-crisp rounded-2xl border hairline-border p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b hairline-border">
+            <div>
+              <h3 class="font-display font-bold text-xl text-ink">Unisex &amp; Male Fit Dimensions</h3>
+              <p class="text-xs sm:text-sm text-slate mt-0.5">Standard garment measurements across our drops.</p>
+            </div>
+
+            <!-- CM / Inches Unit Toggle -->
+            <div class="inline-flex rounded-lg border border-ink p-1 bg-stone">
+              <button type="button" id="unit-cm-btn" onclick="setSizeUnit('cm')" class="px-3.5 py-1.5 rounded-md text-xs font-bold bg-ink text-crisp transition-colors">
+                CM
+              </button>
+              <button type="button" id="unit-in-btn" onclick="setSizeUnit('in')" class="px-3.5 py-1.5 rounded-md text-xs font-bold text-ink transition-colors">
+                INCHES
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-6">
+            <!-- Tops Table -->
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-slate mb-3">Tees, Polos &amp; Button-Up Shirts</p>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="border-b border-ink text-xs uppercase tracking-wider text-ink">
+                      <th class="py-2.5 pr-4">Size</th>
+                      <th class="py-2.5 px-4">Chest Width</th>
+                      <th class="py-2.5 px-4">Body Length</th>
+                      <th class="py-2.5 pl-4">Fit Profile</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tops-size-tbody" class="divide-y hairline-border text-slate">
+                    <!-- Populated via JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Trousers Table -->
+            <div class="pt-6 lg:pt-0 border-t lg:border-t-0 lg:border-l hairline-border lg:pl-8">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate mb-3">Unisex Sets &amp; Trousers</p>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="border-b border-ink text-xs uppercase tracking-wider text-ink">
+                      <th class="py-2.5 pr-4">Size</th>
+                      <th class="py-2.5 px-4">Waist</th>
+                      <th class="py-2.5 px-4">Outseam Length</th>
+                      <th class="py-2.5 pl-4">Leg Cut</th>
+                    </tr>
+                  </thead>
+                  <tbody id="bottoms-size-tbody" class="divide-y hairline-border text-slate">
+                    <!-- Populated via JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. CLEAN EDITORIAL FOOTER -->
+  <footer class="bg-ink text-crisp">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-crisp/15">
+
+        <!-- Brand & Logo Lockup -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-14 h-14 rounded-full bg-crisp p-0.5 overflow-hidden flex items-center justify-center shrink-0">
+              <img
+                src="ref_ca825707.jpeg"
+                alt="TemFit Hub Circular Logo"
+                class="w-full h-full object-contain rounded-full"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <span class="hidden w-full h-full items-center justify-center font-display font-bold text-xs text-ink">TFH</span>
+            </div>
+            <div>
+              <span class="font-display font-bold text-xl text-crisp block">TemFit Hub</span>
+              <span class="text-xs uppercase tracking-[0.16em] text-crisp/70 block mt-0.5">MEN&rsquo;S &amp; UNISEX WEAR</span>
+            </div>
+          </div>
+          <p class="text-sm text-crisp/75 max-w-sm leading-relaxed">
+            Streetwear-inspired everyday fashion. Dress better. Feel greater. Delivery available nationwide across Nigeria.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-crisp/60">Explore</h4>
+          <ul class="space-y-2.5 text-sm text-crisp/85">
+            <li><a href="#shop-drops" class="hover:text-crisp transition-colors">SHOP</a></li>
+            <li><a href="#how-it-works" class="hover:text-crisp transition-colors">ABOUT</a></li>
+            <li><a href="https://wa.me/2348171013543" target="_blank" rel="noopener noreferrer" class="hover:text-crisp transition-colors">WHATSAPP</a></li>
+            <li><button type="button" onclick="openPhotoManagerModal('assign')" class="hover:text-crisp transition-colors text-left">MANAGE SHOP</button></li>
+          </ul>
+        </div>
+
+        <!-- Order & Payment Summary -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-crisp/60">Order &amp; Delivery</h4>
+          <p class="text-sm text-crisp/75 leading-relaxed">
+            Nationwide delivery across Nigeria with bank transfer accepted. Add items to your bag or message us directly on WhatsApp (08171013543).
+          </p>
+          <p class="text-xs text-crisp/60 pt-1">
+            WhatsApp: 08171013543 &bull; Bank Transfer Accepted
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-crisp/60">
+        <p>&copy; <span id="current-year"></span> TemFit Hub. Sample storefront &mdash; replace sample products, prices and images before launch.</p>
+        <p>Men&rsquo;s &amp; Unisex Wear &bull; Nationwide Delivery</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 7. INTERACTIVE ORDER BAG & WHATSAPP CHECKOUT DRAWER -->
+  <div id="bag-drawer-root" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog" aria-labelledby="drawer-title">
+    <!-- Backdrop -->
+    <div id="bag-backdrop" onclick="toggleBagDrawer(false)" class="drawer-backdrop fixed inset-0 bg-ink/50 opacity-0"></div>
+
+    <!-- Drawer Panel -->
+    <div id="bag-panel" class="drawer-panel fixed top-0 right-0 bottom-0 w-full max-w-md bg-crisp border-l border-ink flex flex-col translate-x-full">
+      <!-- Drawer Header -->
+      <div class="px-6 py-5 border-b hairline-border flex items-center justify-between bg-stone">
+        <div>
+          <h2 id="drawer-title" class="font-display font-bold text-xl text-ink">Your Order Bag</h2>
+          <p class="text-xs text-slate mt-0.5">Review pieces &amp; generate Lagos WhatsApp order</p>
+        </div>
+        <button
+          type="button"
+          onclick="toggleBagDrawer(false)"
+          aria-label="Close Order Bag"
+          class="p-2 rounded-lg bg-crisp border hairline-border text-ink hover:bg-stone"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Body (Scrollable) -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-6">
+        <!-- Bag Items List -->
+        <div id="bag-items-container" class="space-y-3">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Delivery & Customer Details Form -->
+        <div id="bag-checkout-fields" class="pt-5 border-t hairline-border space-y-4">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Lagos Delivery Details</h3>
+
+          <div>
+            <label for="bag-zone" class="block text-xs font-semibold text-slate mb-1.5">Delivery Zone</label>
+            <select id="bag-zone" onchange="renderBag()" class="w-full px-3.5 py-2.5 rounded-xl bg-stone border hairline-border text-xs sm:text-sm font-medium text-ink">
+              <option value="2500" data-label="Mainland Core (Ikeja/Yaba/Surulere)">Mainland Core (Ikeja/Yaba/Surulere) — ₦2,500</option>
+              <option value="3000" data-label="Mainland West/North (Alimosho/Festac/Ogba)">Mainland West/North (Alimosho/Festac) — ₦3,000</option>
+              <option value="3500" data-label="Island Central (VI/Ikoyi/Lekki Phase 1)">Island Central (VI/Ikoyi/Lekki Ph 1) — ₦3,500</option>
+              <option value="4500" data-label="Lekki-Ajah Axis (Chevron/VGC/Ajah)">Lekki-Ajah Axis (Chevron/Ajah) — ₦4,500</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="bag-customer-name" class="block text-xs font-semibold text-slate mb-1.5">Your Name</label>
+              <input type="text" id="bag-customer-name" placeholder="e.g. Tunde A." class="w-full px-3.5 py-2.5 rounded-xl bg-crisp border hairline-border text-sm text-ink" />
+            </div>
+            <div>
+              <label for="bag-customer-phone" class="block text-xs font-semibold text-slate mb-1.5">Phone / WhatsApp</label>
+              <input type="tel" id="bag-customer-phone" placeholder="e.g. 0802 123 4567" class="w-full px-3.5 py-2.5 rounded-xl bg-crisp border hairline-border text-sm text-ink" />
+            </div>
+          </div>
+
+          <div>
+            <label for="bag-address" class="block text-xs font-semibold text-slate mb-1.5">Street / Landmark in Lagos</label>
+            <input type="text" id="bag-address" placeholder="e.g. Admiralty Way, Lekki Phase 1" class="w-full px-3.5 py-2.5 rounded-xl bg-crisp border hairline-border text-sm text-ink" />
+          </div>
+        </div>
+
+        <!-- Generated WhatsApp Order Summary Box -->
+        <div id="order-summary-output" class="hidden p-4 rounded-xl bg-stone border border-ink space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b hairline-border">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-ink block">Order Quote Slip</span>
+              <span id="order-ref-code" class="text-[11px] font-mono text-slate">TFH-ORD-0000</span>
+            </div>
+            <span id="order-copied-badge" class="hidden text-xs font-bold text-ink">Copied!</span>
+          </div>
+          <pre id="order-summary-text" class="text-xs font-mono bg-crisp p-3 rounded-lg border hairline-border whitespace-pre-wrap text-ink"></pre>
+          <p class="text-[11px] text-slate leading-relaxed">
+            Valid for 24 hours. Send this slip to <strong>@temfit_hub</strong> to lock stock and dispatch rider.
+          </p>
+        </div>
+      </div>
+
+      <!-- Drawer Footer Totals & Actions -->
+      <div class="p-6 border-t hairline-border bg-stone space-y-3">
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between text-slate">
+            <span>Subtotal</span>
+            <span id="bag-subtotal" class="font-semibold text-ink">₦0</span>
+          </div>
+          <div class="flex justify-between text-slate">
+            <span>Nationwide / Lagos Dispatch</span>
+            <span id="bag-shipping" class="font-semibold text-ink">₦2,500</span>
+          </div>
+          <div class="flex justify-between text-base font-bold text-ink pt-2 border-t hairline-border">
+            <span>Estimated Total</span>
+            <span id="bag-total" class="font-display text-lg">₦0</span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onclick="generateWhatsAppOrder()"
+          class="w-full py-3.5 px-5 rounded-xl bg-ink text-crisp font-semibold text-sm hover:bg-slate transition-colors"
+        >
+          ORDER ON WHATSAPP
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MEASUREMENT GUIDE MODAL -->
+  <div id="size-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50" role="dialog" aria-modal="true" aria-labelledby="size-modal-title">
+    <div class="bg-crisp border border-ink rounded-2xl max-w-lg w-full p-6 sm:p-7 ink-shadow space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b hairline-border">
+        <h3 id="size-modal-title" class="font-display font-bold text-xl text-ink">Quick Lagos Fit Guide</h3>
+        <button type="button" onclick="closeSizeModal()" class="p-1.5 rounded-lg border hairline-border text-ink hover:bg-stone" aria-label="Close modal">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="text-sm text-slate leading-relaxed">
+        Our unisex tees and overshirts are cut with a clean, slightly boxy drape. For a sharper tailored fit on menswear shirts, stay true to your regular size; size up one if you prefer an oversized street silhouette.
+      </p>
+      <div class="bg-stone rounded-xl p-4 border hairline-border text-xs sm:text-sm space-y-2 text-ink">
+        <div class="flex justify-between"><span><strong>Small (S):</strong> Chest 52cm / 20.5"</span><span>Waist 30"</span></div>
+        <div class="flex justify-between"><span><strong>Medium (M):</strong> Chest 55cm / 21.6"</span><span>Waist 32"</span></div>
+        <div class="flex justify-between"><span><strong>Large (L):</strong> Chest 58cm / 22.8"</span><span>Waist 34"</span></div>
+        <div class="flex justify-between"><span><strong>Extra Large (XL):</strong> Chest 61cm / 24.0"</span><span>Waist 36"</span></div>
+      </div>
+      <div class="flex justify-end pt-2">
+        <button type="button" onclick="closeSizeModal()" class="px-5 py-2.5 rounded-xl bg-ink text-crisp text-xs font-semibold hover:bg-slate">
+          Got It
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHOTO & DROP MANAGER MODAL -->
+  <div id="photo-manager-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/55 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="photo-manager-title">
+    <div class="bg-crisp border border-ink rounded-2xl max-w-2xl w-full p-6 sm:p-8 ink-shadow space-y-6 my-8">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b hairline-border">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate">Owner Inventory Studio</span>
+          <h3 id="photo-manager-title" class="font-display font-bold text-2xl text-ink mt-1">Upload Garment Photos &amp; Add Drop Items</h3>
+          <p class="text-xs sm:text-sm text-slate mt-1">
+            Assign a photo from your device or an image URL to an existing item, or add a new piece to your Lagos drop. Saved automatically in this browser.
+          </p>
+        </div>
+        <button type="button" onclick="closePhotoManagerModal()" aria-label="Close photo manager" class="p-2 rounded-lg border hairline-border text-ink hover:bg-stone shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Live Host Deployment Note for 'images/' Folder -->
+      <div class="p-4 rounded-xl bg-stone border border-ink/20 text-xs sm:text-[13px] text-slate space-y-1.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-bold uppercase tracking-[0.14em] text-ink">Going Live for All Shoppers</span>
+          <span class="font-mono text-[11px] font-bold text-ink bg-crisp px-2 py-0.5 rounded border hairline-border">images/*.jpg</span>
+        </div>
+        <p class="leading-relaxed">
+          Device uploads saved in this browser only stay in <strong>your</strong> browser&rsquo;s <code class="font-mono text-[11px] text-ink">localStorage</code>. Before deploying <code class="font-mono text-[11px] text-ink">index.html</code> to a live host (like Vercel, Netlify, GitHub Pages, or <code class="font-mono text-[11px] text-ink">public_html</code>), create an <code class="font-mono text-[11px] text-ink">images/</code> folder right next to <code class="font-mono text-[11px] text-ink">index.html</code> and drop in matching files such as <code class="font-mono text-[11px] text-ink">images/roundneck-tee-01.jpg</code>, <code class="font-mono text-[11px] text-ink">images/pique-polo-02.jpg</code>, <code class="font-mono text-[11px] text-ink">images/oxford-shirt-03.jpg</code>, and <code class="font-mono text-[11px] text-ink">images/unisex-set-04.jpg</code> so every Lagos shopper sees them.
+        </p>
+      </div>
+
+      <!-- Mode Switcher -->
+      <div class="flex gap-2 p-1 rounded-xl bg-stone border hairline-border">
+        <button
+          type="button"
+          id="tab-assign-photo"
+          onclick="switchManagerTab('assign')"
+          class="flex-1 py-2.5 px-4 rounded-lg text-xs sm:text-sm font-bold bg-ink text-crisp transition-colors"
+        >
+          Update Existing Garment Photo
+        </button>
+        <button
+          type="button"
+          id="tab-add-item"
+          onclick="switchManagerTab('add')"
+          class="flex-1 py-2.5 px-4 rounded-lg text-xs sm:text-sm font-bold text-ink hover:bg-crisp transition-colors"
+        >
+          + Add New Drop Item
+        </button>
+      </div>
+
+      <!-- Panel A: Assign Photo to Existing Card -->
+      <form id="panel-assign-photo" onsubmit="handleAssignPhotoSubmit(event)" class="space-y-4">
+        <div>
+          <label for="assign-product-select" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Select Garment Card</label>
+          <select id="assign-product-select" onchange="syncAssignPreviewFromSelect()" class="w-full px-4 py-3 rounded-xl bg-stone border border-ink/25 text-sm font-semibold text-ink focus:outline-none focus:border-ink">
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="assign-file-input" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Pick Image From Device</label>
+            <input
+              type="file"
+              id="assign-file-input"
+              accept="image/*"
+              onchange="handleImageFileChange(event, 'assign')"
+              class="w-full text-xs text-slate file:mr-3 file:py-2.5 file:px-3.5 file:rounded-lg file:border file:border-ink file:text-xs file:font-bold file:bg-stone file:text-ink hover:file:bg-ink hover:file:text-crisp cursor-pointer"
+            />
+          </div>
+
+          <div>
+            <label for="assign-url-input" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Or Paste Image URL</label>
+            <input
+              type="url"
+              id="assign-url-input"
+              placeholder="https://example.com/shirt.jpg"
+              oninput="handleImageUrlInput(event, 'assign')"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-stone border border-ink/25 text-sm text-ink placeholder:text-slate/50 focus:outline-none focus:border-ink"
+            />
+          </div>
+        </div>
+
+        <!-- Live Preview Box -->
+        <div class="p-4 rounded-xl bg-stone border hairline-border flex flex-col sm:flex-row items-center gap-4">
+          <div id="assign-preview-frame" class="w-28 h-28 rounded-xl bg-crisp border hairline-border flex items-center justify-center overflow-hidden shrink-0">
+            <!-- Preview injected via JS -->
+          </div>
+          <div class="flex-1 text-center sm:text-left space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate">Live Photo Preview</p>
+            <p id="assign-preview-status" class="text-xs text-ink font-medium">Choose a file or paste an image URL to preview before saving.</p>
+            <p id="assign-preview-error" class="text-xs text-ink font-bold hidden"></p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <button
+            type="button"
+            onclick="revertSelectedProductPhoto()"
+            class="px-4 py-2.5 rounded-xl bg-crisp text-ink border hairline-border text-xs font-semibold hover:bg-stone transition-colors"
+          >
+            Reset to Default Garment Art
+          </button>
+
+          <button
+            type="submit"
+            class="px-6 py-3 rounded-xl bg-ink text-crisp text-xs sm:text-sm font-semibold hover:bg-slate transition-colors"
+          >
+            Save Garment Photo
+          </button>
+        </div>
+      </form>
+
+      <!-- Panel B: Add New Drop Item -->
+      <form id="panel-add-item" onsubmit="handleAddNewDropItem(event)" class="space-y-4 hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="new-item-title" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Garment Title</label>
+            <input
+              type="text"
+              id="new-item-title"
+              required
+              placeholder="e.g. Lagos Pique Polo — Olive"
+              class="w-full px-4 py-3 rounded-xl bg-stone border border-ink/25 text-sm text-ink placeholder:text-slate/50 focus:outline-none focus:border-ink"
+            />
+          </div>
+
+          <div>
+            <label for="new-item-category" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Category</label>
+            <select id="new-item-category" required class="w-full px-4 py-3 rounded-xl bg-stone border border-ink/25 text-sm font-semibold text-ink focus:outline-none focus:border-ink">
+              <option value="Round-Neck Tee">Round-Neck Tee</option>
+              <option value="Polo">Polo</option>
+              <option value="Button-Up Shirt">Button-Up Shirt</option>
+              <option value="Unisex Set">Unisex Set</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="new-item-fabric" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Fabric &amp; Color Note</label>
+            <input
+              type="text"
+              id="new-item-fabric"
+              placeholder="e.g. Breathable Pique Cotton • Forest"
+              class="w-full px-4 py-3 rounded-xl bg-stone border border-ink/25 text-sm text-ink placeholder:text-slate/50 focus:outline-none focus:border-ink"
+            />
+          </div>
+
+          <div>
+            <label for="new-item-slot-path" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Images Folder Path Slot</label>
+            <input
+              type="text"
+              id="new-item-slot-path"
+              placeholder="e.g. images/olive-polo-08.jpg"
+              oninput="handleSlotPathInput(event, 'new')"
+              class="w-full px-4 py-3 rounded-xl bg-stone border border-ink/25 text-sm font-mono text-ink placeholder:text-slate/50 focus:outline-none focus:border-ink"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="new-item-file" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Upload Clothing Photo</label>
+            <input
+              type="file"
+              id="new-item-file"
+              accept="image/*"
+              onchange="handleImageFileChange(event, 'new')"
+              class="w-full text-xs text-slate file:mr-3 file:py-2.5 file:px-3.5 file:rounded-lg file:border file:border-ink file:text-xs file:font-bold file:bg-stone file:text-ink hover:file:bg-ink hover:file:text-crisp cursor-pointer"
+            />
+          </div>
+
+          <div>
+            <label for="new-item-url" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">Or Paste Photo URL</label>
+            <input
+              type="url"
+              id="new-item-url"
+              placeholder="https://example.com/tee.jpg"
+              oninput="handleImageUrlInput(event, 'new')"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-stone border border-ink/25 text-sm text-ink placeholder:text-slate/50 focus:outline-none focus:border-ink"
+            />
+          </div>
+        </div>
+
+        <!-- New Item Live Preview -->
+        <div class="p-4 rounded-xl bg-stone border hairline-border flex items-center gap-4">
+          <div id="new-preview-frame" class="w-24 h-24 rounded-xl bg-crisp border hairline-border flex items-center justify-center overflow-hidden shrink-0">
+            <!-- Preview injected via JS -->
+          </div>
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate">New Item Photo Preview</p>
+            <p id="new-preview-status" class="text-xs text-ink font-medium">Optional: attach a photo now or use clean garment art and add one later.</p>
+            <p id="new-preview-error" class="text-xs text-ink font-bold hidden"></p>
+          </div>
+        </div>
+
+        <div class="flex justify-end pt-2">
+          <button
+            type="submit"
+            class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-ink text-crisp text-xs sm:text-sm font-semibold hover:bg-slate transition-colors"
+          >
+            Add Item to Lagos Drop
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-full bg-ink text-crisp text-xs sm:text-sm font-semibold shadow-lg border border-crisp/20">
+    Added to Order Bag
+  </div>
+
+  <!-- APPLICATION LOGIC -->
+  <script>
+    const STORAGE_KEY = 'temfit_hub_lagos_drop_v2';
+
+    // Default Curated Shop Data (Men, Unisex, T-Shirts, Hoodies, Polos)
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'tfh-01',
+        name: 'Heavyweight Street Tee — Charcoal',
+        category: 'T-Shirts',
+        audience: ['Men', 'Unisex'],
+        categoryLabel: 'T-Shirts • Unisex',
+        tag: 'Trendy Style',
+        price: 16500,
+        fabric: '100% Combed Cotton • Easy Fit',
+        sizes: ['S', 'M', 'L', 'XL'],
+        illustration: 'tee',
+        slotPath: 'images/tshirt-01.jpg',
+        photoUrl: 'images/tshirt-01.jpg',
+        isCustom: false
+      },
+      {
+        id: 'tfh-02',
+        name: 'Structured Pique Polo — Stone',
+        category: 'Polos',
+        audience: ['Men'],
+        categoryLabel: 'Polos • Men',
+        tag: 'Quality Pick',
+        price: 22500,
+        fabric: 'Breathable Pique Cotton • Sharp Collar',
+        sizes: ['M', 'L', 'XL'],
+        illustration: 'polo',
+        slotPath: 'images/polo-02.jpg',
+        photoUrl: 'images/polo-02.jpg',
+        isCustom: false
+      },
+      {
+        id: 'tfh-03',
+        name: 'Boxy Everyday Hoodie — Ink',
+        category: 'Hoodies',
+        audience: ['Men', 'Unisex'],
+        categoryLabel: 'Hoodies • Unisex',
+        tag: 'Great Value',
+        price: 32000,
+        fabric: 'Soft Loopback Fleece • Unisex Fit',
+        sizes: ['S', 'M', 'L', 'XL'],
+        illustration: 'set',
+        slotPath: 'images/hoodie-03.jpg',
+        photoUrl: 'images/hoodie-03.jpg',
+        isCustom: false
+      },
+      {
+        id: 'tfh-04',
+        name: 'Relaxed Crewneck Tee — Crisp White',
+        category: 'T-Shirts',
+        audience: ['Men', 'Unisex'],
+        categoryLabel: 'T-Shirts • Unisex',
+        tag: 'Trendy Style',
+        price: 15500,
+        fabric: 'Everyday Cotton • Clean Drape',
+        sizes: ['S', 'M', 'L', 'XL'],
+        illustration: 'tee',
+        slotPath: 'images/tshirt-04.jpg',
+        photoUrl: 'images/tshirt-04.jpg',
+        isCustom: false
+      }
+    ];
+
+    let PRODUCTS = loadProductsFromStorage();
+    let activeFilter = 'all';
+    let selectedSizes = {};
+    let bag = [];
+    let pendingAssignPhoto = '';
+    let pendingNewPhoto = '';
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function loadProductsFromStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return DEFAULT_PRODUCTS.map(p => ({ ...p }));
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed) || parsed.length === 0) {
+          return DEFAULT_PRODUCTS.map(p => ({ ...p }));
+        }
+        return parsed.map(item => ({
+          id: String(item.id || ('item-' + Math.random().toString(36).slice(2, 8))),
+          name: String(item.name || 'Curated Piece'),
+          category: String(item.category || 'T-Shirts'),
+          audience: Array.isArray(item.audience) && item.audience.length ? item.audience : ['Men', 'Unisex'],
+          categoryLabel: String(item.categoryLabel || item.category || 'T-Shirts'),
+          tag: String(item.tag || 'Trendy Style'),
+          price: Math.max(1000, Number(item.price) || 15000),
+          fabric: String(item.fabric || 'Lagos Curated Fabric'),
+          sizes: Array.isArray(item.sizes) && item.sizes.length ? item.sizes : ['S', 'M', 'L', 'XL'],
+          illustration: String(item.illustration || getIllustrationForCategory(item.category)),
+          slotPath: typeof item.slotPath === 'string' && item.slotPath.trim()
+            ? item.slotPath.trim()
+            : `images/${String(item.id || 'garment').toLowerCase().replace(/[^a-z0-9-]/g, '-')}.jpg`,
+          photoUrl: typeof item.photoUrl === 'string' ? item.photoUrl : '',
+          isCustom: Boolean(item.isCustom)
+        }));
+      } catch (err) {
+        return DEFAULT_PRODUCTS.map(p => ({ ...p }));
+      }
+    }
+
+    function saveProductsToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(PRODUCTS));
+      } catch (err) {
+        showToast('Photo saved for this session (storage limit reached for large files)');
+      }
+    }
+
+    function syncSelectedSizes() {
+      PRODUCTS.forEach(p => {
+        if (!selectedSizes[p.id] || !p.sizes.includes(selectedSizes[p.id])) {
+          selectedSizes[p.id] = p.sizes.includes('L') ? 'L' : p.sizes[0];
+        }
+      });
+    }
+
+    function getIllustrationForCategory(category) {
+      switch (category) {
+        case 'Polos':
+        case 'Polo':
+          return 'polo';
+        case 'Hoodies':
+        case 'Button-Up Shirt':
+        case 'Unisex Set':
+          return 'set';
+        case 'T-Shirts':
+        case 'Round-Neck Tee':
+        default:
+          return 'tee';
+      }
+    }
+
+    function getGarmentSVG(type) {
+      if (type === 'polo') {
+        return `
+          <svg viewBox="0 0 180 140" class="w-28 h-24" fill="none" aria-hidden="true">
+            <path d="M48 26L74 16L90 28L106 16L132 26L156 58L138 74L126 60V124H54V60L42 74L24 58L48 26Z" fill="#F2F0EC" stroke="#141414" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M74 16L90 38L106 16" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="90" y1="38" x2="90" y2="66" stroke="#141414" stroke-width="2.5"/>
+          </svg>
+        `;
+      }
+      if (type === 'set') {
+        return `
+          <svg viewBox="0 0 180 140" class="w-28 h-24" fill="none" aria-hidden="true">
+            <path d="M36 22L58 14L72 22L86 14L108 22L124 46L108 58L98 46V74H46V46L36 58L20 46L36 22Z" fill="#F2F0EC" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M112 34H154L162 124H142L135 72L128 124H108L112 34Z" fill="#3A3A3A" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+        `;
+      }
+      return `
+        <svg viewBox="0 0 180 140" class="w-28 h-24" fill="none" aria-hidden="true">
+          <path d="M46 28L72 18C77 25 103 25 108 18L134 28L158 58L138 74L126 58V122H54V58L42 74L22 58L46 28Z" fill="#141414" stroke="#141414" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M72 18C77 25 103 25 108 18" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      `;
+    }
+
+    function generateQuoteRefCode(prefix = 'TFH-ORD') {
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      return `${prefix}-${rand}`;
+    }
+
+    // Format Currency in Nigerian Naira
+    function formatNaira(amount) {
+      return '₦' + Number(amount).toLocaleString('en-NG');
+    }
+
+    function renderProductMedia(product) {
+      const safeUrl = escapeHtml(product.photoUrl);
+      const safeName = escapeHtml(product.name);
+      if (product.photoUrl) {
+        return `
+          <img
+            src="${safeUrl}"
+            alt="${safeName}"
+            class="w-full h-full object-cover rounded-xl"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center">
+            ${getGarmentSVG(product.illustration)}
+          </div>
+        `;
+      }
+      return getGarmentSVG(product.illustration);
+    }
+
+    function renderPreviewBox(mode, photoSource, illustrationType = 'tee') {
+      const frameId = mode === 'assign' ? 'assign-preview-frame' : 'new-preview-frame';
+      const frame = document.getElementById(frameId);
+      if (!frame) return;
+
+      const safeSource = escapeHtml(photoSource || '');
+      if (safeSource) {
+        frame.innerHTML = `
+          <img
+            src="${safeSource}"
+            alt="Garment photo preview"
+            class="w-full h-full object-cover rounded-xl"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center">
+            ${getGarmentSVG(illustrationType)}
+          </div>
+        `;
+      } else {
+        frame.innerHTML = `<div class="w-full h-full flex items-center justify-center">${getGarmentSVG(illustrationType)}</div>`;
+      }
+    }
+
+    // Render Product Catalog Grid
+    function renderCatalog() {
+      syncSelectedSizes();
+      const grid = document.getElementById('catalog-grid');
+      if (!grid) return;
+
+      const filtered = activeFilter === 'all'
+        ? PRODUCTS
+        : PRODUCTS.filter(p =>
+            p.category === activeFilter ||
+            (Array.isArray(p.audience) && p.audience.includes(activeFilter))
+          );
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-10 rounded-2xl bg-stone border hairline-border text-center space-y-3">
+            <p class="font-display font-semibold text-lg text-ink">No pieces in ${escapeHtml(activeFilter)} yet</p>
+            <button type="button" onclick="openPhotoManagerModal('add')" class="px-4 py-2.5 rounded-xl bg-ink text-crisp text-xs font-semibold">
+              + Add a ${escapeHtml(activeFilter)} Item
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(product => {
+        const currentSize = selectedSizes[product.id];
+        const sizeButtons = product.sizes.map(sz => {
+          const isSelected = sz === currentSize;
+          return `
+            <button
+              type="button"
+              onclick="selectProductSize('${escapeHtml(product.id)}', '${escapeHtml(sz)}')"
+              class="w-9 h-9 rounded-lg text-xs font-bold border transition-colors ${
+                isSelected
+                  ? 'bg-ink text-crisp border-ink'
+                  : 'bg-crisp text-ink hairline-border hover:bg-stone'
+              }"
+            >
+              ${escapeHtml(sz)}
+            </button>
+          `;
+        }).join('');
+
+        const hasPhoto = Boolean(product.photoUrl);
+        const managementActions = `
+          <div class="flex items-center justify-between gap-2 mt-3 pt-3 border-t hairline-border text-[11px]">
+            <button
+              type="button"
+              onclick="openPhotoManagerModal('assign', '${escapeHtml(product.id)}')"
+              class="font-bold text-ink underline underline-offset-4 hover:text-slate"
+            >
+              ${hasPhoto ? 'Change Photo' : '+ Upload Photo'}
+            </button>
+            <div class="flex items-center gap-3">
+              ${hasPhoto ? `<button type="button" onclick="revertProductPhoto('${escapeHtml(product.id)}')" class="font-semibold text-slate hover:text-ink">Revert Art</button>` : ''}
+              ${product.isCustom ? `<button type="button" onclick="removeCustomProduct('${escapeHtml(product.id)}')" class="font-bold text-ink hover:underline">Remove</button>` : ''}
+            </div>
+          </div>
+        `;
+
+        return `
+          <article class="bg-crisp rounded-2xl border hairline-border overflow-hidden flex flex-col justify-between hover:border-ink transition-colors">
+            <div>
+              <!-- Garment Visual Frame -->
+              <div class="bg-stone fabric-weave p-4 border-b hairline-border relative">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="px-2.5 py-1 rounded-md bg-crisp border hairline-border text-[11px] font-bold text-ink">${escapeHtml(product.tag)}</span>
+                  <span class="text-[11px] font-semibold text-slate">${escapeHtml(product.categoryLabel)}</span>
+                </div>
+                <div class="h-36 rounded-xl bg-crisp/70 border hairline-border flex items-center justify-center overflow-hidden">
+                  ${renderProductMedia(product)}
+                </div>
+                <div class="mt-2 flex items-center justify-between gap-2 text-[10px] font-mono text-slate">
+                  <span class="truncate" title="${escapeHtml(product.slotPath || '')}">Slot: ${escapeHtml(product.slotPath || 'images/item.jpg')}</span>
+                </div>
+              </div>
+
+              <!-- Product Details -->
+              <div class="p-5">
+                <h3 class="font-display font-semibold text-lg text-ink leading-snug">${escapeHtml(product.name)}</h3>
+                <p class="text-xs text-slate mt-1">${escapeHtml(product.fabric)}</p>
+                <p class="font-display font-bold text-xl text-ink mt-3">${formatNaira(product.price)}</p>
+
+                <!-- Size Pills -->
+                <div class="mt-4">
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-slate mb-2">Select Size</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${sizeButtons}
+                  </div>
+                </div>
+
+                ${managementActions}
+              </div>
+            </div>
+
+            <!-- Add to Bag CTA -->
+            <div class="px-5 pb-5">
+              <button
+                type="button"
+                onclick="addToBag('${escapeHtml(product.id)}')"
+                class="w-full py-3 px-4 rounded-xl bg-ink text-crisp text-xs sm:text-sm font-semibold hover:bg-slate transition-colors flex items-center justify-center gap-2"
+              >
+                <span>Add to Order Bag</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Filter Tab Listeners & Collection Jump Helper
+    function applyCollectionFilter(filterValue) {
+      activeFilter = filterValue;
+      document.querySelectorAll('.filter-tab').forEach(b => {
+        const match = b.dataset.filter === filterValue;
+        b.classList.toggle('bg-ink', match);
+        b.classList.toggle('text-crisp', match);
+        b.classList.toggle('border-ink', match);
+        b.classList.toggle('bg-crisp', !match);
+        b.classList.toggle('text-ink', !match);
+        b.classList.toggle('hairline-border', !match);
+      });
+      renderCatalog();
+      document.getElementById('shop-drops')?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.filter-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        applyCollectionFilter(btn.dataset.filter);
+      });
+    });
+
+    function selectProductSize(productId, size) {
+      selectedSizes[productId] = size;
+      renderCatalog();
+    }
+
+    // Photo & Drop Manager Modal Controls
+    function openPhotoManagerModal(initialTab = 'assign', preselectedId = '') {
+      populateAssignSelect(preselectedId);
+      switchManagerTab(initialTab);
+      const modal = document.getElementById('photo-manager-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePhotoManagerModal() {
+      const modal = document.getElementById('photo-manager-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function switchManagerTab(tab) {
+      const assignTab = document.getElementById('tab-assign-photo');
+      const addTab = document.getElementById('tab-add-item');
+      const assignPanel = document.getElementById('panel-assign-photo');
+      const addPanel = document.getElementById('panel-add-item');
+
+      if (tab === 'add') {
+        addTab.classList.add('bg-ink', 'text-crisp');
+        addTab.classList.remove('text-ink');
+        assignTab.classList.remove('bg-ink', 'text-crisp');
+        assignTab.classList.add('text-ink');
+        addPanel.classList.remove('hidden');
+        assignPanel.classList.add('hidden');
+        renderPreviewBox('new', pendingNewPhoto, getIllustrationForCategory(document.getElementById('new-item-category').value));
+      } else {
+        assignTab.classList.add('bg-ink', 'text-crisp');
+        assignTab.classList.remove('text-ink');
+        addTab.classList.remove('bg-ink', 'text-crisp');
+        addTab.classList.add('text-ink');
+        assignPanel.classList.remove('hidden');
+        addPanel.classList.add('hidden');
+        syncAssignPreviewFromSelect();
+      }
+    }
+
+    function populateAssignSelect(preselectedId = '') {
+      const select = document.getElementById('assign-product-select');
+      select.innerHTML = PRODUCTS.map(p =>
+        `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} (${escapeHtml(p.category)})</option>`
+      ).join('');
+      if (preselectedId && PRODUCTS.some(p => p.id === preselectedId)) {
+        select.value = preselectedId;
+      }
+      syncAssignPreviewFromSelect();
+    }
+
+    function syncAssignPreviewFromSelect() {
+      const id = document.getElementById('assign-product-select').value;
+      const product = PRODUCTS.find(p => p.id === id);
+      document.getElementById('assign-file-input').value = '';
+      document.getElementById('assign-url-input').value = '';
+      document.getElementById('assign-preview-error').classList.add('hidden');
+
+      if (!product) return;
+      pendingAssignPhoto = product.photoUrl || product.slotPath || '';
+      renderPreviewBox('assign', pendingAssignPhoto, product.illustration);
+      const isDataUrl = pendingAssignPhoto.startsWith('data:');
+      document.getElementById('assign-preview-status').textContent = isDataUrl
+        ? `Browser upload active (${product.slotPath || 'images/item.jpg'}). Drop a matching file in images/ before deploying.`
+        : `Folder slot: ${product.slotPath || 'images/item.jpg'} (falls back cleanly to garment art until file is added).`;
+    }
+    function handleSlotPathInput(event, mode) {
+      const raw = event.target.value.trim();
+      const normalized = raw
+        ? (raw.startsWith('images/') ? raw : `images/${raw.replace(/^\/+/, '')}`)
+        : '';
+      if (mode === 'new') {
+        pendingNewPhoto = normalized;
+        document.getElementById('new-item-url').value = '';
+        const cat = document.getElementById('new-item-category').value;
+        renderPreviewBox('new', pendingNewPhoto, getIllustrationForCategory(cat));
+        document.getElementById('new-preview-status').textContent = normalized
+          ? `Slot set to ${normalized} (place matching file in images/ on your live host).`
+          : 'Optional: attach a photo now or use clean garment art and add one later.';
+      }
+    }
+
+    function handleImageFileChange(event, mode) {
+      const file = event.target.files && event.target.files[0];
+      const errEl = document.getElementById(mode === 'assign' ? 'assign-preview-error' : 'new-preview-error');
+      const statusEl = document.getElementById(mode === 'assign' ? 'assign-preview-status' : 'new-preview-status');
+      errEl.classList.add('hidden');
+
+      if (!file) return;
+      if (!file.type.startsWith('image/')) {
+        errEl.textContent = 'Please select a valid image file (JPG, PNG, or WebP).';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function(loadEvent) {
+        const dataUrl = String(loadEvent.target.result || '');
+        if (mode === 'assign') {
+          pendingAssignPhoto = dataUrl;
+          document.getElementById('assign-url-input').value = '';
+          const product = PRODUCTS.find(p => p.id === document.getElementById('assign-product-select').value);
+          renderPreviewBox('assign', pendingAssignPhoto, product ? product.illustration : 'tee');
+          statusEl.textContent = `Loaded file: ${file.name}`;
+        } else {
+          pendingNewPhoto = dataUrl;
+          document.getElementById('new-item-url').value = '';
+          const cat = document.getElementById('new-item-category').value;
+          renderPreviewBox('new', pendingNewPhoto, getIllustrationForCategory(cat));
+          statusEl.textContent = `Loaded file: ${file.name}`;
+        }
+      };
+      reader.onerror = function() {
+        errEl.textContent = 'Could not read that image file. Try another image or paste a URL.';
+        errEl.classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleImageUrlInput(event, mode) {
+      const url = event.target.value.trim();
+      const errEl = document.getElementById(mode === 'assign' ? 'assign-preview-error' : 'new-preview-error');
+      const statusEl = document.getElementById(mode === 'assign' ? 'assign-preview-status' : 'new-preview-status');
+      errEl.classList.add('hidden');
+
+      const isSafePath = !url || /^(https?:\/\/|images\/)/i.test(url);
+      if (!isSafePath) {
+        errEl.textContent = 'Enter a valid http(s) URL or an images/... folder path.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      if (mode === 'assign') {
+        pendingAssignPhoto = url;
+        const product = PRODUCTS.find(p => p.id === document.getElementById('assign-product-select').value);
+        renderPreviewBox('assign', pendingAssignPhoto, product ? product.illustration : 'tee');
+        statusEl.textContent = url ? `Previewing path/URL: ${url}` : 'Cleared; reverting to slot or garment art.';
+      } else {
+        pendingNewPhoto = url;
+        const cat = document.getElementById('new-item-category').value;
+        renderPreviewBox('new', pendingNewPhoto, getIllustrationForCategory(cat));
+        statusEl.textContent = url ? `Previewing path/URL: ${url}` : 'Using clean garment art.';
+      }
+    }
+
+    function handleAssignPhotoSubmit(event) {
+      event.preventDefault();
+      const id = document.getElementById('assign-product-select').value;
+      const product = PRODUCTS.find(p => p.id === id);
+      if (!product) return;
+
+      const typedUrl = document.getElementById('assign-url-input').value.trim();
+      const chosenPhoto = typedUrl || pendingAssignPhoto;
+      if (typedUrl && !/^(https?:\/\/|images\/)/i.test(typedUrl)) {
+        const errEl = document.getElementById('assign-preview-error');
+        errEl.textContent = 'Enter a valid http(s) URL or an images/... folder path.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      product.photoUrl = chosenPhoto;
+      if (typedUrl && typedUrl.startsWith('images/')) {
+        product.slotPath = typedUrl;
+      }
+      saveProductsToStorage();
+      renderCatalog();
+      closePhotoManagerModal();
+      showToast(`Photo updated for ${product.name}`);
+    }
+
+    function revertProductPhoto(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      product.photoUrl = product.slotPath || '';
+      saveProductsToStorage();
+      renderCatalog();
+      showToast(`Reset ${product.name} to slot ${product.slotPath || 'default art'}`);
+    }
+
+    function revertSelectedProductPhoto() {
+      const id = document.getElementById('assign-product-select').value;
+      revertProductPhoto(id);
+      syncAssignPreviewFromSelect();
+    }
+
+    function removeCustomProduct(productId) {
+      const idx = PRODUCTS.findIndex(p => p.id === productId && p.isCustom);
+      if (idx === -1) return;
+      const removedName = PRODUCTS[idx].name;
+      PRODUCTS.splice(idx, 1);
+      delete selectedSizes[productId];
+      bag = bag.filter(item => item.id !== productId);
+      saveProductsToStorage();
+      renderCatalog();
+      renderBag();
+      showToast(`Removed ${removedName}`);
+    }
+
+    function handleAddNewDropItem(event) {
+      event.preventDefault();
+      const title = document.getElementById('new-item-title').value.trim();
+      const category = document.getElementById('new-item-category').value;
+      const price = Number(document.getElementById('new-item-price').value);
+      const fabric = document.getElementById('new-item-fabric').value.trim() || `${category} • Curated Lagos Edit`;
+      const rawSlot = document.getElementById('new-item-slot-path').value.trim();
+      const slotPath = rawSlot
+        ? (rawSlot.startsWith('images/') ? rawSlot : `images/${rawSlot.replace(/^\/+/, '')}`)
+        : `images/${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'drop-item'}.jpg`;
+      const typedUrl = document.getElementById('new-item-url').value.trim();
+
+      if (!title || !price || price < 1000) return;
+      if (typedUrl && !/^(https?:\/\/|images\/)/i.test(typedUrl)) {
+        const errEl = document.getElementById('new-preview-error');
+        errEl.textContent = 'Enter a valid http(s) URL or an images/... folder path.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      const photoUrl = typedUrl || pendingNewPhoto || slotPath;
+      const newItem = {
+        id: 'custom-' + Date.now(),
+        name: title,
+        category,
+        categoryLabel: category,
+        tag: 'New Drop',
+        price,
+        fabric,
+        sizes: ['S', 'M', 'L', 'XL'],
+        illustration: getIllustrationForCategory(category),
+        slotPath,
+        photoUrl,
+        isCustom: true
+      };
+
+      PRODUCTS.unshift(newItem);
+      selectedSizes[newItem.id] = 'L';
+      saveProductsToStorage();
+      renderCatalog();
+
+      document.getElementById('panel-add-item').reset();
+      pendingNewPhoto = '';
+      renderPreviewBox('new', '', getIllustrationForCategory('Round-Neck Tee'));
+      document.getElementById('new-preview-status').textContent = 'Optional: attach a photo now or use clean garment art and add one later.';
+      closePhotoManagerModal();
+      showToast(`Added "${title}" to Current Lagos Drop`);
+    }
+
+    // Order Bag Management
+    function addToBag(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const size = selectedSizes[productId];
+      const existing = bag.find(item => item.id === productId && item.size === size);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bag.push({
+          id: product.id,
+          name: product.name,
+          size,
+          price: product.price,
+          qty: 1
+        });
+      }
+
+      renderBag();
+      showToast(`${product.name} (${size}) added to bag`);
+    }
+
+    function updateBagQty(index, delta) {
+      if (!bag[index]) return;
+      bag[index].qty += delta;
+      if (bag[index].qty <= 0) {
+        bag.splice(index, 1);
+      }
+      renderBag();
+    }
+
+    function renderBag() {
+      const totalItems = bag.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('bag-count-badge').textContent = totalItems;
+
+      const container = document.getElementById('bag-items-container');
+      const zoneSelect = document.getElementById('bag-zone');
+      const shippingFee = bag.length > 0 ? Number(zoneSelect.value) : 0;
+      const subtotal = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const total = subtotal + shippingFee;
+
+      document.getElementById('bag-subtotal').textContent = formatNaira(subtotal);
+      document.getElementById('bag-shipping').textContent = formatNaira(shippingFee);
+      document.getElementById('bag-total').textContent = formatNaira(total);
+
+      if (bag.length === 0) {
+        container.innerHTML = `
+          <div class="p-6 rounded-xl bg-stone border hairline-border text-center space-y-2">
+            <p class="font-display font-semibold text-base text-ink">Your Order Bag is empty</p>
+            <p class="text-xs text-slate">Select your size on any piece in the Lagos Drop to add it here.</p>
+          </div>
+        `;
+        document.getElementById('order-summary-output').classList.add('hidden');
+        return;
+      }
+
+      container.innerHTML = bag.map((item, idx) => `
+        <div class="p-4 rounded-xl bg-stone border hairline-border flex items-center justify-between gap-3">
+          <div>
+            <p class="font-semibold text-sm text-ink">${escapeHtml(item.name)}</p>
+            <p class="text-xs text-slate mt-0.5">Size: <strong>${escapeHtml(item.size)}</strong> &bull; ${formatNaira(item.price)} each</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="updateBagQty(${idx}, -1)" class="w-7 h-7 rounded-md bg-crisp border hairline-border text-ink font-bold text-sm hover:bg-ink hover:text-crisp">-</button>
+            <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+            <button type="button" onclick="updateBagQty(${idx}, 1)" class="w-7 h-7 rounded-md bg-crisp border hairline-border text-ink font-bold text-sm hover:bg-ink hover:text-crisp">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function generateWhatsAppOrder() {
+      if (bag.length === 0) {
+        showToast('Add at least one item to your Order Bag first');
+        return;
+      }
+
+      const name = document.getElementById('bag-customer-name').value.trim() || 'Lagos Customer';
+      const phone = document.getElementById('bag-customer-phone').value.trim() || 'Not provided';
+      const address = document.getElementById('bag-address').value.trim() || 'Lagos Dispatch Address';
+      const zoneSelect = document.getElementById('bag-zone');
+      const zoneLabel = zoneSelect.options[zoneSelect.selectedIndex].dataset.label;
+      const shippingFee = Number(zoneSelect.value);
+      const subtotal = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const total = subtotal + shippingFee;
+      const orderRef = generateQuoteRefCode('TFH-ORD');
+
+      const lines = bag.map(item =>
+        `• ${item.name} [Size ${item.size}] x${item.qty} — ${formatNaira(item.price * item.qty)}`
+      ).join('\n');
+
+      const summary = [
+        `TEMFIT HUB ORDER (${orderRef})`,
+        '------------------------------',
+        lines,
+        '------------------------------',
+        `Subtotal: ${formatNaira(subtotal)}`,
+        `Delivery (${zoneLabel}): ${formatNaira(shippingFee)}`,
+        `Estimated Total: ${formatNaira(total)}`,
+        'Payment: Bank Transfer Accepted',
+        'WhatsApp: 08171013543',
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Address: ${address}`
+      ].join('\n');
+
+      document.getElementById('order-ref-code').textContent = orderRef;
+      document.getElementById('order-summary-text').textContent = summary;
+      document.getElementById('order-summary-output').classList.remove('hidden');
+
+      copyTextToClipboard(summary, () => {
+        const badge = document.getElementById('order-copied-badge');
+        badge.classList.remove('hidden');
+        showToast('Order summary copied for WhatsApp!');
+        setTimeout(() => badge.classList.add('hidden'), 2500);
+      });
+    }
+
+    function toggleBagDrawer(open) {
+      const root = document.getElementById('bag-drawer-root');
+      const backdrop = document.getElementById('bag-backdrop');
+      const panel = document.getElementById('bag-panel');
+
+      if (open) {
+        root.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          backdrop.classList.remove('opacity-0');
+          backdrop.classList.add('opacity-100');
+          panel.classList.remove('translate-x-full');
+          panel.classList.add('translate-x-0');
+        });
+      } else {
+        backdrop.classList.remove('opacity-100');
+        backdrop.classList.add('opacity-0');
+        panel.classList.remove('translate-x-0');
+        panel.classList.add('translate-x-full');
+        setTimeout(() => {
+          root.classList.add('hidden');
+        }, 280);
+      }
+    }
+
+    // Size Chart Data & Toggle (CM / Inches)
+    const SIZE_DATA = {
+      cm: {
+        tops: [
+          { size: 'S', chest: '52 cm', length: '69 cm', fit: 'Relaxed Boxy' },
+          { size: 'M', chest: '55 cm', length: '72 cm', fit: 'Relaxed Boxy' },
+          { size: 'L', chest: '58 cm', length: '74 cm', fit: 'Relaxed Boxy' },
+          { size: 'XL', chest: '61 cm', length: '77 cm', fit: 'Oversized Drape' }
+        ],
+        bottoms: [
+          { size: 'S', waist: '76 cm (30")', outseam: '101 cm', cut: 'Straight Taper' },
+          { size: 'M', waist: '81 cm (32")', outseam: '103 cm', cut: 'Straight Taper' },
+          { size: 'L', waist: '86 cm (34")', outseam: '105 cm', cut: 'Relaxed Straight' },
+          { size: 'XL', waist: '91 cm (36")', outseam: '107 cm', cut: 'Relaxed Straight' }
+        ]
+      },
+      in: {
+        tops: [
+          { size: 'S', chest: '20.5"', length: '27.2"', fit: 'Relaxed Boxy' },
+          { size: 'M', chest: '21.6"', length: '28.3"', fit: 'Relaxed Boxy' },
+          { size: 'L', chest: '22.8"', length: '29.1"', fit: 'Relaxed Boxy' },
+          { size: 'XL', chest: '24.0"', length: '30.3"', fit: 'Oversized Drape' }
+        ],
+        bottoms: [
+          { size: 'S', waist: '30"', outseam: '39.8"', cut: 'Straight Taper' },
+          { size: 'M', waist: '32"', outseam: '40.5"', cut: 'Straight Taper' },
+          { size: 'L', waist: '34"', outseam: '41.3"', cut: 'Relaxed Straight' },
+          { size: 'XL', waist: '36"', outseam: '42.1"', cut: 'Relaxed Straight' }
+        ]
+      }
+    };
+
+    function setSizeUnit(unit) {
+      const cmBtn = document.getElementById('unit-cm-btn');
+      const inBtn = document.getElementById('unit-in-btn');
+
+      if (unit === 'cm') {
+        cmBtn.classList.add('bg-ink', 'text-crisp');
+        inBtn.classList.remove('bg-ink', 'text-crisp');
+      } else {
+        inBtn.classList.add('bg-ink', 'text-crisp');
+        cmBtn.classList.remove('bg-ink', 'text-crisp');
+      }
+
+      document.getElementById('tops-size-tbody').innerHTML = SIZE_DATA[unit].tops.map(r => `
+        <tr>
+          <td class="py-3 pr-4 font-bold text-ink">${r.size}</td>
+          <td class="py-3 px-4">${r.chest}</td>
+          <td class="py-3 px-4">${r.length}</td>
+          <td class="py-3 pl-4 font-medium text-ink">${r.fit}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('bottoms-size-tbody').innerHTML = SIZE_DATA[unit].bottoms.map(r => `
+        <tr>
+          <td class="py-3 pr-4 font-bold text-ink">${r.size}</td>
+          <td class="py-3 px-4">${r.waist}</td>
+          <td class="py-3 px-4">${r.outseam}</td>
+          <td class="py-3 pl-4 font-medium text-ink">${r.cut}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Modal, Mobile Nav & Clipboard Utilities
+    function openSizeModal() {
+      const modal = document.getElementById('size-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSizeModal() {
+      const modal = document.getElementById('size-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast-banner');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function copyTextToClipboard(text, callback) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        if (callback) callback();
+      } catch (err) {
+        showToast('Please select and copy the summary manually');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Initialize Page
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    renderCatalog();
+    setSizeUnit('cm');
+    renderBag();
+  </script>
+</body>
+</html>
